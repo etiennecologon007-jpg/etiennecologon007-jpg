@@ -28,5 +28,5 @@
 
 ### 📫 Me contacter
 
-* **Email :** [ton.email@exemple.com]
-* **LinkedIn :** [Lien vers ton profil LinkedIn]
+* **Email :** etiennecologon007@gmail.com
+* **LinkedIn :** [[Lien vers ton profil LinkedIn]](https://www.linkedin.com/in/etienne-cologon-7b0696448/)
