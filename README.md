@@ -29,4 +29,4 @@
 ### 📫 Me contacter
 
 * **Email :** etiennecologon007@gmail.com
-* **LinkedIn :** [[Lien vers ton profil LinkedIn]](https://www.linkedin.com/in/etienne-cologon-7b0696448/)
+* **LinkedIn :** https://www.linkedin.com/in/etienne-cologon-7b0696448/
