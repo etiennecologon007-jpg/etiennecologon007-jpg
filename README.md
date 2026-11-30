@@ -1,16 +1,32 @@
-## Hi there 👋
+# Salut, moi c'est Étienne Cologon 👋
 
-<!--
-**etiennecologon007-jpg/etiennecologon007-jpg** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Étudiant en **2e année de BUT Informatique** à l'IUT Grand Ouest Normandie (site d'Ifs / Université de Caen), parcours *Réalisation d'applications : conception, développement et validation*.
 
-Here are some ideas to get you started:
+🎯 **Actuellement à la recherche d'un stage en développement informatique**
+* **Durée :** 8 à 10 semaines
+* **Période :** à partir du 5 avril 2027
+* **Secteur :** Caen et son agglomération
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### 🛠️ Compétences techniques
+
+* **Langages :** Java, C, PHP, JavaScript, SQL / PL-SQL, HTML5 / CSS3
+* **Développement & Frameworks :** JavaFX, PDO / Architecture MVC, Bootstrap, programmation système POSIX (threads, sémaphores, pipes, sockets)
+* **Bases de données :** PostgreSQL, MySQL, Oracle
+* **Outils & Environnements :** Git / GitHub, Linux (Ubuntu / Debian), VS Code, Eclipse, StarUML, JUnit
+* **Projets perso & 3D :** Unreal Engine 5 (Blueprints, Niagara VFX), Blender, prototypage de jeux web (HTML5/JS)
+
+---
+
+### 💻 Ce que tu trouveras sur mon profil
+
+* Des **projets universitaires** en développement applicatif (JavaFX, conception orientée objet), web (PHP/SQL) et programmation système en C.
+* Des **prototypes personnels** et mini-jeux développés en JavaScript / HTML5 pour expérimenter et apprendre par la pratique.
+
+---
+
+### 📫 Me contacter
+
+* **Email :** [ton.email@exemple.com]
+* **LinkedIn :** [Lien vers ton profil LinkedIn]
